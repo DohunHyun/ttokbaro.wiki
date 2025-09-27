@@ -9,4 +9,3 @@
 ## 🛠 개발 목적
 - AI + 커뮤니티 협업 기반 Fact-check 실험
 - 개인 역량 강화 (Next.js, Spring Boot, 모노레포, AI CLI)
-- 포트폴리오/면접 활용
